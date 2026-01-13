@@ -1,0 +1,15 @@
+external
+archive
+resnet/coco_dataset
+resnet/vresnet
+.idea
+yolo/.idea
+yolo/.venv
+yolo/manual_preds
+yolo/runlogs
+yolo/sanity_out
+yolo/yolo_dataset
+yolo/yolov8n.pt
+yolo/runs
+yolo/backups
+
