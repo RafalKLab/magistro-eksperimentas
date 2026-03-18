@@ -1,7 +1,7 @@
 external
 archive
-resnet/coco_dataset
-resnet/vresnet
+resnet(deprecated)/coco_dataset
+resnet(deprecated)/vresnet
 .idea
 yolo/.idea
 yolo/.venv
@@ -12,4 +12,7 @@ yolo/yolo_dataset
 yolo/yolov8n.pt
 yolo/runs
 yolo/backups
-
+faster-r-cnn/.idea
+faster-r-cnn/venv
+faster-r-cnn/coco_dataset
+faster-r-cnn/runs
